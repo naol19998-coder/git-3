@@ -1,6 +1,10 @@
-print("hello world")
 #calculator
-def calculate(a,b):
+def add(a,b):
     return(a+b)
+def subtruct(a,b):
+    return(a-b)
+def multiplication(a,b):
+    return (a*b)
 
-print(calculate(3,4))
+print(add(3,4))
+print(subtruct(37,6))
