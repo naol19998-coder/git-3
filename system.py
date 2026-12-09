@@ -7,5 +7,6 @@ def multiplication(a,b):
     return (a*b)
 def division(a,b):
     return a/b
-print(add(3,4))
+    
+print(f" the multiplication of those two numbers is {a*b}")
 print(subtruct(37,6))
